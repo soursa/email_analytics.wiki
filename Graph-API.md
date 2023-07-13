@@ -1,5 +1,11 @@
 # Welcome to the Graph API cheat sheets.
 
+## Important links
+Link on API documentation: [link](https://learn.microsoft.com/en-us/javascript/api/outlook) 
+Graph sandbox: [Graph Explorer](https://developer.microsoft.com/en-us/graph/graph-explorer)
+Message object methods: [link](https://learn.microsoft.com/en-us/graph/api/resources/message?view=graph-rest-1.0)
+Microsoft UI kit: [ссылка](https://developer.microsoft.com/en-us/fluentui#/)
+
 ## Common commands for graph
 
 Link on Microsoft Graph exlorer: https://developer.microsoft.com/en-us/graph/graph-explorer
