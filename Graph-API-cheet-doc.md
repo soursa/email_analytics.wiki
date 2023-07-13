@@ -1,4 +1,4 @@
-# Graph API
+# Graph API commands
 
 ## Important links
 Link on API documentation: [link](https://learn.microsoft.com/en-us/javascript/api/outlook)<br> 
