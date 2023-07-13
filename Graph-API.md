@@ -4,7 +4,7 @@
 Link on API documentation: [link](https://learn.microsoft.com/en-us/javascript/api/outlook)<br> 
 Graph sandbox: [Graph Explorer](https://developer.microsoft.com/en-us/graph/graph-explorer)<br>
 Message object methods: [link](https://learn.microsoft.com/en-us/graph/api/resources/message?view=graph-rest-1.0)<br>
-Microsoft UI kit: [ссылка](https://developer.microsoft.com/en-us/fluentui#/)<br>
+Microsoft UI kit: [link](https://developer.microsoft.com/en-us/fluentui#/)<br>
 
 ## Common commands for graph
 
